@@ -1,7 +1,12 @@
 [package]
-name = "task-manager-iced"
+name = "pdf-reader"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+hound = "3.5.1"
 iced = "0.13.1"
+nfd = "0.0.4"
+pdf-extract = "0.10.0"
+rodio = "0.21.1"
+tts = "0.26.3"
